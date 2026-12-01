@@ -171,3 +171,36 @@ Voir `AUDIT-GSC-360-2026-11-17.md`.
 - **Indexées :** `/agence-ia-immobilier-maroc/` (P1) et `/rapprochement-encaissements-cod/`, explorées le 17/11.
 - **Inchangées :** les 10 autres pages. Aucune anomalie technique.
 - **Action :** sitemap renvoyé. Détail dans `SEO-ORGANIC-GROWTH-PLAN.md`, section 7.
+
+### 01/12 : contrôle à 2 semaines (inspection API, J+14)
+
+**Bilan : 4 pages sur 14 indexées** (contre 2 le 17/11).
+
+| URL | 17/11 | 01/12 | Dernière exploration | Pages référentes vues par Google |
+|---|---|---|---|---|
+| `/agence-ia-immobilier-maroc/` (P1) | indexée | **Envoyée et indexée** | 17/11 | 1 |
+| `/rapprochement-encaissements-cod/` | indexée | **Envoyée et indexée** | 17/11 | 1 |
+| `/automatisation-ia-agence-transport/` | Explorée, non indexée | **Envoyée et indexée** ✅ | 23/11 | 2 |
+| `/workflow-ia-coach-musculation-maroc-2025/` | Explorée, non indexée | **Envoyée et indexée** ✅ | 29/11 | 1 |
+| `/agent-ia-clinique-veterinaire-maroc/` | Détectée | Détectée, non indexée | – | 0 |
+| `/agent-ia-institut-beaute-maroc/` | Détectée | Détectée, non indexée | – | 0 |
+| `/confirmation-commande-cod-whatsapp-maroc/` | Détectée | Détectée, non indexée | – | 0 |
+| `/food-cost-restaurant-prix-achat/` | Inconnue | Détectée, non indexée (progression) | – | 0 |
+| `/automatisation-centre-de-formation-maroc/` | Inconnue | Détectée, non indexée (progression) | – | 0 |
+| `/comparer-devis-automatisation-ia-maroc/` | Détectée | Détectée, non indexée | – | 0 |
+| `/agent-ia-cabinet-dentaire-maroc/` | Inconnue | Google ne reconnaît pas cette URL | – | 0 |
+| `/agent-ia-pharmacie-maroc/` | Inconnue | Google ne reconnaît pas cette URL | – | 0 |
+| `/suivi-relance-devis-sans-double-saisie/` | Détectée | Google ne reconnaît pas cette URL | – | 0 |
+| `/ia-salon-coiffure-automatisation/` | Explorée, non indexée | inchangé | 16/06 | 1 |
+
+**Lecture :**
+- **Transport :** indexé sans réécriture, après une nouvelle exploration (contenu enrichi le 03/11).
+- **Coach :** indexé **dans sa version actuelle**, qui reste en ligne inchangée. La proposition B2B locale (non publiée) n'est donc plus nécessaire pour l'indexation. Elle reste une option qualité, soumise à votre décision.
+- **Les 8 pages non explorées** sont toutes dans le sitemap et reliées depuis des pages indexées (profondeur 2). Leur blocage est la **demande d'exploration de Google**, pas un défaut technique. Google n'a encore exploré aucune d'elles.
+- **Statut qui varie entre deux relevés** (« Détectée » ↔ « Ne reconnaît pas ») sans exploration : c'est connu sur l'API d'inspection, et ce n'est pas un recul.
+
+**Article 4505 `/fidelisation-salle-de-sport/` :**
+- publication vérifiée : HTTP 200, `follow, index`, canonique auto-référente, présent dans `post-sitemap.xml` ;
+- GSC : « Détectée, actuellement non indexée », pas encore explorée.
+
+**Aucune action sur le site et aucune nouvelle soumission du sitemap**, conformément à la consigne. Prochain contrôle : 22/12.
