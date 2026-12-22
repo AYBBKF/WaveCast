@@ -204,3 +204,78 @@ Voir `AUDIT-GSC-360-2026-11-17.md`.
 - GSC : « Détectée, actuellement non indexée », pas encore explorée.
 
 **Aucune action sur le site et aucune nouvelle soumission du sitemap**, conformément à la consigne. Prochain contrôle : 22/12.
+
+### 22/12 : bilan à 5 semaines (inspection API, J+35)
+
+**Bilan : 4 pages sur 14 indexées** (stable depuis le 01/12). L'article 4505 `/fidelisation-salle-de-sport/` est désormais **indexé** (exploré le 20/12).
+
+| URL | 01/12 | 22/12 | Dernière exploration | Pages référentes vues par Google |
+|---|---|---|---|---|
+| `/agence-ia-immobilier-maroc/` | indexée | indexée | 12/12 | 1 |
+| `/rapprochement-encaissements-cod/` | indexée | indexée | 17/12 | 1 (accueil) |
+| `/automatisation-ia-agence-transport/` | indexée | indexée | 16/12 | 2 |
+| `/workflow-ia-coach-musculation-maroc-2025/` | indexée | indexée | 18/12 | 1 |
+| `/food-cost-restaurant-prix-achat/` | Détectée | Détectée, non indexée | – | 0 |
+| `/ia-salon-coiffure-automatisation/` | Explorée, non indexée | Détectée, non indexée (lecture API variable) | – | 1 |
+| dentaire, pharmacie, vétérinaire, institut de beauté, COD WhatsApp, centre de formation, relance devis, comparer devis (8) | Détectée ou inconnue | **Google ne reconnaît pas cette URL** | jamais | 0 |
+
+- Ces 8 pages n'ont **jamais été explorées**, en 4 mois pour les pages métiers (publiées les 12–18/08, révisées le 28/10).
+- Le passage de « Détectée » à « ne reconnaît pas » s'observe sans aucune exploration entre deux relevés. Il reflète une lecture variable de l'API d'inspection, **pas un recul**.
+- `/qualification-scoring-leads-ia/` (301) est désormais « Page avec redirection » : réexplorée le 13/12, c'est réglé.
+
+#### Analyse approfondie des 4 pages métiers non explorées
+
+**1. Pages sources des liens : pertinentes et indexées.**
+- Les 4 pages reçoivent 3 à 8 liens.
+- Ils viennent de pages **toutes indexées** et thématiquement liées :
+  - `/agents-ia/` (bloc « Par métier ») ;
+  - `/chatbots-experience-client/prise-de-rendez-vous-ia/` ;
+  - `/chatbots-experience-client/chatbot-whatsapp-maroc/` ;
+  - `/ia/automatisation-ia-casablanca/` ;
+  - `/technology-ai-structurer-une-demarche-fiable/` ;
+  - les pages sœurs indexées kiné, opticien, garage et docteur.
+- Les ancres sont descriptives (« agent IA pour cabinet dentaire au Maroc »…).
+- **Ajouter des liens n'est pas le levier.** Aucun lien supplémentaire n'est recommandé.
+
+**2. Pages référentes vues par Google : aucune.**
+- Google ne relie encore aucune de ces 4 URL à une page référente, alors que les sources indexées ont été réexplorées en décembre (casablanca 13/12, chatbot WhatsApp 20/12, agents IA 20/12).
+- Lecture : Google **connaît** ces liens mais **ne priorise pas** l'exploration de ces URL. C'est un signal de faible demande d'exploration pour ce groupe de pages, pas un problème d'accès.
+
+**3. Différenciation éditoriale entre pages sœurs.** Mesure : similarité Jaccard sur les 5-grammes du contenu.
+
+| Paire | Similarité | Lecture |
+|---|---|---|
+| dentaire × **kiné** (indexée) | **0,33** | même gabarit : mêmes intertitres, mêmes paragraphes génériques |
+| dentaire × vétérinaire | **0,29** | idem |
+| vétérinaire × **kiné** (indexée) | **0,22** | idem |
+| pharmacie × autres | 0,03 à 0,05 | contenu propre |
+| institut de beauté × autres | 0,03 à 0,05 | contenu propre |
+
+- **Dentaire et vétérinaire** reprennent le gabarit de la page kiné, déjà indexée, à environ 30 % du texte en séquences identiques :
+  - intertitres identiques : « Gestion traditionnelle ou automatisée : ce qui change concrètement », « Mettre en œuvre un agent IA dans son cabinet / sa clinique, étape par étape », « Points essentiels à retenir », « Définitions utiles » ;
+  - paragraphes génériques communs.
+  - C'est la **cause éditoriale la plus probable** : Google peut juger ces deux pages comme des variantes d'une page qu'il a déjà.
+- **Pharmacie et institut de beauté** sont rédactionnellement distincts. Leur non-exploration relève surtout de la demande d'exploration du groupe : URL au même format `/agent-ia-<métier>-maroc/`, publiées en série la même semaine.
+- **Données concrètes faibles** sur les 4 pages : 0 à 4 chiffres vérifiables chacune (durées, volumes, étapes chiffrées). Les pages qui se ressemblent par la structure ne se distinguent pas non plus par les faits.
+- **Signal de confiance à corriger :**
+  - la page dentaire affiche dans ses sources « Source primaire directe non retrouvée » (carte sanitaire 2020 relayée par la presse) ;
+  - la page pharmacie attribue au « Conseil de la concurrence » un constat sur les heures d'accès aux médicaments, sans lien vers l'avis cité.
+  - Ces deux références sont à **sourcer à la source primaire ou à retirer**.
+
+#### Recommandations éditoriales (aucune appliquée : votre accord est nécessaire)
+
+| Priorité | Page | Recommandation | Ampleur |
+|---|---|---|---|
+| 1 | Dentaire | Réécrire les sections communes au gabarit kiné avec des situations propres au cabinet dentaire : urgences et douleurs hors horaires, rappels de détartrage et de contrôle, devis de soins longs (prothèses, implants, orthodontie) à expliquer et relancer, annulations et créneaux libérés, prise en charge AMO ou mutuelle (orientation administrative uniquement, aucune information médicale). Remplacer la référence « source primaire non retrouvée ». | réécriture partielle (~40 % du texte) |
+| 2 | Vétérinaire | Même démarche : rappels de vaccins et de vermifuges liés au carnet de l'animal, urgences de nuit et orientation vers une garde, suivi post-opératoire, services annexes (pension, toilettage), fiches par animal plutôt que par client. | réécriture partielle (~40 %) |
+| 3 | Pharmacie | Sourcer ou retirer le constat attribué au Conseil de la concurrence. Ajouter un scénario chiffré présenté comme scénario type : volumes de messages, étapes, temps de réponse cible. Aucun chiffre ni client inventé. | ajout ciblé |
+| 4 | Institut de beauté | Contenu distinct. Ajouter 2 ou 3 éléments concrets (exemple de déroulé de réservation, gestion des forfaits et séances, politique d'acompte et d'absence) pour renforcer l'utilité. | ajout ciblé |
+| 5 | Les 4 | Après les modifications : « Demander une indexation » dans l'interface Search Console, URL par URL. C'est à faire par vous : l'API ne le permet pas. Pas de nouvelle soumission du sitemap. | action manuelle |
+| – | Gabarit | Pour les prochaines pages métiers : pas plus d'une page par semaine. Partir d'une trame d'intertitres propre à chaque métier, pas d'un gabarit commun. | méthode |
+
+**Non recommandé :**
+- ajouter des liens internes supplémentaires : les sources actuelles sont déjà pertinentes et indexées ;
+- fusionner ces pages : chaque métier correspond à une intention de recherche distincte ;
+- passer ces pages en noindex.
+
+**Aucune modification du site.** Surfer n'est pas connecté : pas de score mesuré.
